@@ -1,6 +1,4 @@
-■モダンJavascriptの基礎から始める挫折しないためのReact入門
-開発環境
-
+■総論
 □仮想DOM
 　DOM:Document Object Model
  直接DOMを操作するor仮想DOM
@@ -26,3 +24,39 @@
 
 □SPA
  Single Page Application
+
+
+□const,let
+・const:変数は上書き不可能、オブジェクトのプロパティは変更可能
+・let:上書き可能、再定義不可能
+
+□テンプレ―ト文字列
+文字列内に変数の値をいれる時
+＄｛｝
+
+□アロー関数
+const 関数名　＝　（変数）　＝＞｛ return 変数｝
+
+□分割代入
+const [a, b] = 配列
+const {a, b} = オブジェクト
+でa,bをキーにしてバリューを取り出せるようになる
+
+□デフォルト値、引数など
+const sayHello = (name = "デフォルト値")
+
+□スプレッド構文
+・配列の展開
+　...配列
+・まとめる
+　const arr2 =[1, 2, 3, 4, 5];
+　const [a, b, ...arr3] = arr2;
+・配列のコピー、結合
+ 参照の問題で、こちらの方が良い
+
+
+
+
+
+
+
